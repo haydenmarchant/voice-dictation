@@ -1,0 +1,5 @@
+brew "ffmpeg"
+brew "whisper.cpp"
+brew "ollama"
+brew "jq"
+cask "hammerspoon"
